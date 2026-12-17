@@ -1,5 +1,32 @@
 [
   {
+    "id": "zag-systems",
+    "company": "ZagSystems",
+    "role": "Software Engineer",
+    "type": "Freelance",
+    "workMode": "Remote",
+    "location": "Cairo, Egypt",
+    "period": "Sep 2026 — Oct 2026",
+    "icon": "./images/zag-systems.jpg",
+    "projectLink": "https://www.majesty-pharma.com/",
+    "projectLabel": "Majesty Pharma",
+    "highlights": [
+      "Built a bilingual (Arabic/English) website for Majesty Pharma using HTML, CSS, and JavaScript.",
+      "Implemented RTL/LTR support, dark mode, a product carousel, and a validated contact form.",
+      "Improved performance to a 99/100 Lighthouse score.",
+      "Containerized the project with Docker and deployed it on a VPS."
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "RTL/LTR",
+      "Docker",
+      "VPS Deployment",
+      "Performance Optimization"
+    ]
+  },
+  {
     "id": "nokia",
     "company": "Nokia",
     "role": "Infrastructure Engineer Intern",
