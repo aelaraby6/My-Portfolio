@@ -188,72 +188,6 @@
     "demo": "https://monte-carlo-pi-estimation.vercel.app/"
   },
   {
-    "id": "hr-tracker",
-    "title": "HR Tracker",
-    "category": "Systems",
-    "featured": false,
-    "image": "./images/h.png",
-    "description": "Desktop management application built for the HR leadership team at ICPC Zagazig Community to track, score, and analyze competitive programming community cohorts.",
-    "stack": [
-      "Python",
-      "Tkinter",
-      "Data Analysis",
-      "Desktop App"
-    ],
-    "github": "https://github.com/aelaraby6/HR-Tracker",
-    "demo": ""
-  },
-  {
-    "id": "amazon-products-eda",
-    "title": "Amazon Products Exploratory Data Analysis",
-    "category": "AI & ML",
-    "featured": false,
-    "image": "./images/am.png",
-    "description": "Exploratory data analysis on Amazon product datasets investigating pricing distributions, discount elasticities, customer rating correlations, and business performance metrics.",
-    "stack": [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-      "Seaborn"
-    ],
-    "github": "https://github.com/aelaraby6/Amazon-Products-EDA",
-    "demo": ""
-  },
-  {
-    "id": "learnova",
-    "title": "Learnova",
-    "category": "Web",
-    "featured": false,
-    "image": "./images/ll.png",
-    "description": "Full-stack e-learning and course distribution management platform designed to streamline student enrollments, instructor dashboards, and multimedia content delivery.",
-    "stack": [
-      "React.js",
-      "Laravel",
-      "PHP",
-      "MySQL",
-      "REST API"
-    ],
-    "github": "https://github.com/aelaraby6/Learnova",
-    "demo": ""
-  },
-  {
-    "id": "2048-game",
-    "title": "2048 Puzzle Game",
-    "category": "Games",
-    "featured": false,
-    "image": "./images/gg.png",
-    "description": "Clean browser implementation of the classic 2048 puzzle game with tile animation algorithms, score caching, and keyboard event bindings.",
-    "stack": [
-      "JavaScript",
-      "CSS3 Grid",
-      "HTML5",
-      "Game Algorithms"
-    ],
-    "github": "https://github.com/aelaraby6/2048-Game",
-    "demo": "https://aelaraby6.github.io/2048-Game/"
-  },
-  {
     "id": "echosteps",
     "title": "EchoSteps",
     "category": "Games",
@@ -283,21 +217,5 @@
     ],
     "github": "https://github.com/aelaraby6/Pokemon-Game",
     "demo": "https://aelaraby6.github.io/Pokemon-Game"
-  },
-  {
-    "id": "contact-manager-book",
-    "title": "Contact Manager Book",
-    "category": "Systems",
-    "featured": false,
-    "image": "./images/cm.png",
-    "description": "C++ contact management application built with object-oriented principles, dynamic memory allocation arrays, persistent file stream I/O, and binary search.",
-    "stack": [
-      "C++",
-      "Data Structures",
-      "File I/O",
-      "OOP"
-    ],
-    "github": "https://github.com/aelaraby6/Contact-Manager-Book",
-    "demo": ""
   }
 ]
