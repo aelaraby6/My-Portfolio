@@ -28,7 +28,7 @@ export default function CertificatesSection() {
             key={cert.id}
             className="glass-card rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800/80 hover:border-cyan-500/40 flex flex-col justify-between group transition-all duration-300 relative overflow-hidden"
           >
-            {/* Top Tag Header (Clean without emojis) */}
+            {/* Top Tag Header*/}
             <div className="flex items-center justify-between gap-2 mb-4">
               <span className="text-xs font-mono font-semibold text-slate-500 dark:text-slate-400">
                 {cert.issuer}
