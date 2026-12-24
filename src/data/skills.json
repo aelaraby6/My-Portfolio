@@ -51,6 +51,15 @@
     ]
   },
   {
+    "category": "ML / RESEARCH",
+    "skills": [
+      { "name": "PyTorch", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" },
+      { "name": "CUDA", "icon": "https://cdn.simpleicons.org/nvidia" },
+      { "name": "TensorFlow", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
+      { "name": "Scikit-learn", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" }
+    ]
+  },
+  {
     "category": "TESTING & TOOLS",
     "skills": [
       { "name": "Postman", "icon": "https://cdn.simpleicons.org/postman" },
