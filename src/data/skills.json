@@ -28,6 +28,13 @@
     ]
   },
   {
+    "category": "WEB / MOBILE",
+    "skills": [
+      { "name": "React Native", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
+      { "name": "Expo", "icon": "https://cdn.simpleicons.org/expo" }
+    ]
+  },
+  {
     "category": "DATABASES & STORAGE",
     "skills": [
       { "name": "PostgreSQL", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
