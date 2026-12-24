@@ -15,7 +15,7 @@
     ]
   },
   {
-    "category": "WEB",
+    "category": "WEB & MOBILE",
     "skills": [
       { "name": "Node.js", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
       { "name": "Express.js", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" },
@@ -24,12 +24,7 @@
       { "name": "GraphQL", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" },
       { "name": "RESTful APIs", "icon": "https://cdn.simpleicons.org/fastapi" },
       { "name": "React", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
-      { "name": "Next.js", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" }
-    ]
-  },
-  {
-    "category": "WEB / MOBILE",
-    "skills": [
+      { "name": "Next.js", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
       { "name": "React Native", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
       { "name": "Expo", "icon": "https://cdn.simpleicons.org/expo" }
     ]
