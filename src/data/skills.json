@@ -60,28 +60,5 @@
       { "name": "TensorFlow", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
       { "name": "Scikit-learn", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" }
     ]
-  },
-  {
-    "category": "TESTING & TOOLS",
-    "skills": [
-      { "name": "Postman", "icon": "https://cdn.simpleicons.org/postman" },
-      { "name": "Swagger", "icon": "https://cdn.simpleicons.org/swagger" },
-      { "name": "Jest", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" },
-      { "name": "Pandas", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" },
-      { "name": "NumPy", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" },
-      { "name": "Figma", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" },
-      { "name": "Jira", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" }
-    ]
-  },
-  {
-    "category": "CORE ARCHITECTURE",
-    "skills": [
-      { "name": "SOLID Principles", "icon": "https://cdn.simpleicons.org/codecrafters" },
-      { "name": "Design Patterns", "icon": "https://cdn.simpleicons.org/blueprint" },
-      { "name": "Clean Architecture", "icon": "https://cdn.simpleicons.org/diagramsdotnet" },
-      { "name": "Data Structures & Algorithms", "icon": "https://cdn.simpleicons.org/leetcode" },
-      { "name": "Database Schema Design", "icon": "https://cdn.simpleicons.org/prisma" },
-      { "name": "JWT & RBAC Security", "icon": "https://cdn.simpleicons.org/jsonwebtokens" }
-    ]
   }
 ]
