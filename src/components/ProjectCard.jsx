@@ -1,6 +1,7 @@
 import React from 'react';
 import { ExternalLink, Star } from 'lucide-react';
 import { GithubIcon } from './Icons';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function ProjectCard({ project }) {
   return (
@@ -13,7 +14,7 @@ export default function ProjectCard({ project }) {
       {project.image && (
         <div className="relative w-full h-44 sm:h-48 overflow-hidden bg-slate-950 border-b border-slate-200/60 dark:border-slate-800/80">
           <img
-            src={project.image}
+            src={assetUrl(project.image)}
             alt={project.title}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             loading="lazy"

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import certificatesData from '../data/certifications.json';
 import { ExternalLink, X } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function CertificatesSection() {
   const [activeImage, setActiveImage] = useState(null);
@@ -42,10 +43,10 @@ export default function CertificatesSection() {
             {cert.image && (
               <div 
                 className="relative w-full h-36 rounded-xl overflow-hidden bg-slate-950 mb-4 border border-slate-200/60 dark:border-slate-800 cursor-pointer group/img"
-                onClick={() => setActiveImage(cert.image)}
+                onClick={() => setActiveImage(assetUrl(cert.image))}
               >
                 <img
-                  src={cert.image}
+                  src={assetUrl(cert.image)}
                   alt={cert.title}
                   className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300"
                   loading="lazy"

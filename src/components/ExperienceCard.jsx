@@ -1,5 +1,6 @@
 import React from 'react';
 import { Briefcase, Building2, ExternalLink } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function ExperienceCard({ exp }) {
   return (
@@ -15,7 +16,7 @@ export default function ExperienceCard({ exp }) {
           <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center shrink-0 shadow-sm overflow-hidden group-hover:scale-105 transition-transform">
             {exp.icon ? (
               <img 
-                src={exp.icon} 
+                src={assetUrl(exp.icon)} 
                 alt={exp.company} 
                 className="w-full h-full object-cover"
                 loading="lazy"

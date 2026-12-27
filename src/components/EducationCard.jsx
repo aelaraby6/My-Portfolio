@@ -5,6 +5,7 @@ import {
   X 
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function EducationCard({ item }) {
   const [activeImage, setActiveImage] = useState(null);
@@ -22,7 +23,7 @@ export default function EducationCard({ item }) {
           <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center shrink-0 shadow-sm overflow-hidden group-hover:scale-105 transition-transform">
             {item.icon ? (
               <img 
-                src={item.icon} 
+                src={assetUrl(item.icon)} 
                 alt={item.institution} 
                 className="w-full h-full object-cover"
                 loading="lazy"
@@ -139,11 +140,11 @@ export default function EducationCard({ item }) {
               <button
                 key={idx}
                 type="button"
-                onClick={() => setActiveImage(img)}
+                onClick={() => setActiveImage(assetUrl(img))}
                 className="relative rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 group/img aspect-video bg-slate-950 cursor-pointer focus-visible:ring-2 focus-visible:ring-cyan-400"
               >
                 <img 
-                  src={img} 
+                  src={assetUrl(img)} 
                   alt={`${item.institution} media ${idx + 1}`} 
                   className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300"
                   loading="lazy"
