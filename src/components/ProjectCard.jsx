@@ -61,18 +61,12 @@ export default function ProjectCard({ project, index }) {
       <div className="mt-auto pt-3 border-t border-slate-200/70 dark:border-white/[0.06] flex flex-col gap-2.5">
         {/* Tech Stack Tags (compact dot-separated row) */}
         <div className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[9.5px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-500">
-          {project.stack.slice(0, 3).map((tech, idx) => (
+          {project.stack.map((tech, idx) => (
             <React.Fragment key={idx}>
               {idx > 0 && <span className="text-slate-300 dark:text-slate-700 select-none">•</span>}
               <span>{tech}</span>
             </React.Fragment>
           ))}
-          {project.stack.length > 3 && (
-            <>
-              <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
-              <span className="text-slate-400 dark:text-slate-600">+{project.stack.length - 3}</span>
-            </>
-          )}
         </div>
 
         {/* Footer Actions: Code & Live Pills */}
