@@ -20,7 +20,7 @@ export default function Contact({ onBackToHome }) {
   };
 
   return (
-    <div className="py-12 sm:py-16">
+    <div className="py-6 sm:py-12 lg:py-14">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Navigation Breadcrumb */}
@@ -52,13 +52,13 @@ export default function Contact({ onBackToHome }) {
         </div>
 
         {/* Transmission Form Card */}
-        <div className="glass-card p-6 sm:p-10 rounded-3xl border border-slate-200/90 dark:border-slate-800/90 relative overflow-hidden shadow-xl">
+        <div className="glass-card p-4 min-[400px]:p-6 sm:p-10 rounded-2xl sm:rounded-3xl border border-slate-200/90 dark:border-slate-800/90 relative overflow-hidden shadow-xl">
           
           {/* Top Subtle Gradient */}
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
 
           {submitted && (
-            <div className="mb-6 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 flex items-center gap-3 text-xs font-mono animate-in fade-in duration-300">
+            <div className="mb-6 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 flex flex-wrap sm:flex-nowrap items-center gap-3 text-xs font-mono animate-in fade-in duration-300">
               <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0" />
               <span>Email client opened successfully! Transmit your dispatch there.</span>
             </div>
@@ -78,7 +78,7 @@ export default function Contact({ onBackToHome }) {
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   placeholder="e.g. Alex Turing"
-                  className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-base sm:text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
                 />
               </div>
 
@@ -93,7 +93,7 @@ export default function Contact({ onBackToHome }) {
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   placeholder="alex@domain.com"
-                  className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-base sm:text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
                 />
               </div>
             </div>
@@ -109,7 +109,7 @@ export default function Contact({ onBackToHome }) {
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                 placeholder="Backend Engineering Role / Project Collaboration"
-                className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
+                className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-base sm:text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono placeholder:text-slate-400 dark:placeholder:text-slate-600"
               />
             </div>
 
@@ -124,7 +124,7 @@ export default function Contact({ onBackToHome }) {
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                 placeholder="Write your message here..."
-                className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono resize-none placeholder:text-slate-400 dark:placeholder:text-slate-600"
+                className="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-[#070d20]/80 border border-slate-300/80 dark:border-slate-800 text-slate-900 dark:text-white text-base sm:text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-mono resize-none placeholder:text-slate-400 dark:placeholder:text-slate-600"
               />
             </div>
 

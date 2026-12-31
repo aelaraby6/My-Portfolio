@@ -27,7 +27,7 @@ export default function Teaching({ onBackToHome, courseSlug, onNavigateToCourse 
   }
 
   return (
-    <div className="py-10 sm:py-16">
+    <div className="py-6 sm:py-12 lg:py-14">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         {/* Back link */}
         <button

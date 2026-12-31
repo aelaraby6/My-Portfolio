@@ -8,12 +8,12 @@ export default function EducationTimeline() {
     <div className="relative w-full max-w-5xl mx-auto">
       
       {/* Trajectory Header Banner */}
-      <div className="flex items-center justify-between mb-8 pb-4 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-8 pb-4 border-b border-slate-200/80 dark:border-slate-800/80">
         <div className="flex items-center gap-2 text-xs font-mono text-cyan-600 dark:text-cyan-400">
-          <Milestone className="w-4 h-4" />
+          <Milestone className="w-4 h-4 shrink-0" />
           <span>ACADEMIC TRAJECTORY TIMELINE</span>
         </div>
-        <div className="text-xs font-mono text-slate-500 dark:text-slate-400">
+        <div className="text-xs font-mono text-slate-500 dark:text-slate-400 whitespace-nowrap shrink-0">
           2023 — 2027
         </div>
       </div>

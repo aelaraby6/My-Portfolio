@@ -49,7 +49,7 @@ export default function Home() {
           <div className="lg:col-span-7 flex flex-col justify-center items-center text-center lg:items-start lg:text-left min-w-0">
             
             {/* Big Bold Headline Name */}
-            <h1 className="w-full max-w-full text-[clamp(1.75rem,8.2vw,3.75rem)] md:text-[clamp(3rem,6.5vw,4.5rem)] lg:text-[clamp(2.75rem,5vw,4.5rem)] xl:text-[clamp(3.75rem,5.2vw,5rem)] 2xl:text-[5.25rem] font-black tracking-tight text-slate-900 dark:text-white uppercase leading-[0.98] mb-6 sm:mb-8 lg:mb-10 break-words">
+            <h1 className="w-full max-w-full text-[clamp(1.5rem,8.2vw,3.75rem)] md:text-[clamp(3rem,6.5vw,4.5rem)] lg:text-[clamp(2.75rem,5vw,4.5rem)] xl:text-[clamp(3.75rem,5.2vw,5rem)] 2xl:text-[5.25rem] font-black tracking-tight text-slate-900 dark:text-white uppercase leading-[0.98] mb-6 sm:mb-8 lg:mb-10 break-words">
               {profileData.displayName || profileData.name}
             </h1>
 

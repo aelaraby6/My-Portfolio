@@ -4,14 +4,14 @@ import { assetUrl } from '../utils/assetUrl';
 
 export default function ExperienceCard({ exp }) {
   return (
-    <div className="glass-card rounded-2xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800/90 hover:border-cyan-500/40 relative overflow-hidden group transition-all duration-300">
+    <div className="glass-card rounded-2xl p-4 min-[400px]:p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800/90 hover:border-cyan-500/40 relative overflow-hidden group transition-all duration-300">
       
       {/* Subtle top accent gradient */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-indigo-500 to-purple-500 opacity-80" />
 
       {/* Header: Company Logo, Role, Company Name, Type Badge */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
-        <div className="flex items-start gap-4">
+        <div className="flex items-start gap-3 sm:gap-4 min-w-0">
           {/* Logo / Emblem */}
           <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center shrink-0 shadow-sm overflow-hidden group-hover:scale-105 transition-transform">
             {exp.icon ? (
@@ -31,7 +31,7 @@ export default function ExperienceCard({ exp }) {
             )}
           </div>
 
-          <div>
+          <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap mb-1">
               <span className="text-xs font-mono font-bold text-cyan-600 dark:text-cyan-400">
                 {exp.company}
@@ -82,10 +82,10 @@ export default function ExperienceCard({ exp }) {
             href={exp.projectLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-mono font-medium transition-all group/btn shadow-sm"
+            className="inline-flex items-center gap-2 max-w-full px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-mono font-medium leading-snug transition-all group/btn shadow-sm"
           >
-            <span>Live Platform: {exp.projectLabel || exp.company}</span>
-            <ExternalLink className="w-3.5 h-3.5 opacity-70 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
+            <span className="min-w-0 break-words">Live Platform: {exp.projectLabel || exp.company}</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-70 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
           </a>
         </div>
       )}

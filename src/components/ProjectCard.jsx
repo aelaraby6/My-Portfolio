@@ -11,9 +11,9 @@ export default function ProjectCard({ project, index }) {
     <div className="rounded-2xl overflow-hidden bg-white/90 dark:bg-[#0d111a]/85 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] hover:border-sky-400/50 dark:hover:border-sky-400/35 hover:shadow-lg hover:shadow-sky-500/5 p-4 sm:p-5 flex flex-col gap-3.5 group transition-all duration-300 relative h-full">
       
       {/* Top Row: Thumbnail + Title & Short Description */}
-      <div className="flex flex-col sm:flex-row gap-4">
+      <div className="flex flex-col min-[480px]:flex-row gap-4">
         {/* Left Square Thumbnail Frame */}
-        <div className="relative w-full h-40 sm:w-[96px] sm:h-[96px] shrink-0 self-start rounded-xl overflow-hidden bg-slate-100 dark:bg-[#141923] border border-slate-200/70 dark:border-white/[0.06] flex items-center justify-center">
+        <div className="relative w-full h-40 min-[480px]:w-[96px] min-[480px]:h-[96px] shrink-0 self-start rounded-xl overflow-hidden bg-slate-100 dark:bg-[#141923] border border-slate-200/70 dark:border-white/[0.06] flex items-center justify-center">
           {project.image && !imgFailed ? (
             <img
               src={assetUrl(project.image)}
@@ -33,8 +33,8 @@ export default function ProjectCard({ project, index }) {
         {/* Right Header + One-Sentence Description */}
         <div className="flex flex-col flex-grow min-w-0">
           {/* Header Row: Title + Meta */}
-          <div className="flex items-start justify-between gap-2 mb-1.5">
-            <h3 className="text-[15px] font-bold text-slate-900 dark:text-white leading-snug group-hover:text-sky-600 dark:group-hover:text-sky-300 transition-colors">
+          <div className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1 mb-1.5">
+            <h3 className="text-[15px] font-bold text-slate-900 dark:text-white leading-snug group-hover:text-sky-600 dark:group-hover:text-sky-300 transition-colors min-w-0">
               {project.title}
             </h3>
             <div className="flex items-center gap-1 shrink-0 pt-0.5">

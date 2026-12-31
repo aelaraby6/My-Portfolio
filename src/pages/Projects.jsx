@@ -14,7 +14,7 @@ export default function Projects({ onBackToHome }) {
   }, [activeCategory]);
 
   return (
-    <div className="py-8 sm:py-12">
+    <div className="py-6 sm:py-12">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Navigation Breadcrumb */}
@@ -55,8 +55,8 @@ export default function Projects({ onBackToHome }) {
         </div>
 
         {/* Segmented Filter Pill Bar */}
-        <div className="mb-7 overflow-x-auto pb-1 no-scrollbar">
-          <div className="inline-flex items-center gap-1 p-1 rounded-full bg-slate-100/90 dark:bg-[#0d111a]/85 border border-slate-200/80 dark:border-white/[0.08] backdrop-blur-md">
+        <div className="mb-7">
+          <div className="inline-flex flex-wrap items-center gap-1 p-1 rounded-2xl min-[400px]:rounded-full bg-slate-100/90 dark:bg-[#0d111a]/85 border border-slate-200/80 dark:border-white/[0.08] backdrop-blur-md max-w-full">
             {categories.map((cat) => {
               const isActive = activeCategory === cat;
               return (
@@ -64,7 +64,7 @@ export default function Projects({ onBackToHome }) {
                   key={cat}
                   type="button"
                   onClick={() => setActiveCategory(cat)}
-                  className={`px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200 cursor-pointer whitespace-nowrap ${
+                  className={`px-3 sm:px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200 cursor-pointer whitespace-nowrap ${
                     isActive
                       ? 'bg-white dark:bg-sky-500/20 text-slate-900 dark:text-sky-200 shadow-sm border border-slate-200/80 dark:border-sky-400/25'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 border border-transparent'

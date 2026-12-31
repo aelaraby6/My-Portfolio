@@ -4,7 +4,7 @@ import { ArrowLeft, Cpu, Terminal } from 'lucide-react';
 
 export default function Skills({ onBackToHome }) {
   return (
-    <div className="py-12 sm:py-16">
+    <div className="py-6 sm:py-12 lg:py-14">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Navigation Breadcrumb */}
@@ -42,18 +42,18 @@ export default function Skills({ onBackToHome }) {
               
               {/* Monospace Uppercase Category Header */}
               <div className="flex items-center gap-3">
-                <h2 className="text-xs sm:text-[13px] font-mono font-semibold tracking-widest text-slate-500 dark:text-slate-400 uppercase">
+                <h2 className="text-xs sm:text-[13px] font-mono font-semibold tracking-widest text-slate-500 dark:text-slate-400 uppercase min-w-0">
                   {categoryGroup.category}
                 </h2>
-                <div className="h-[1px] flex-grow bg-slate-200/60 dark:bg-slate-800/60" />
+                <div className="hidden min-[380px]:block h-[1px] flex-grow bg-slate-200/60 dark:bg-slate-800/60" />
               </div>
 
               {/* Skills Capsule Pills Flow */}
-              <div className="flex flex-wrap gap-2.5 sm:gap-3">
+              <div className="flex flex-wrap gap-2 sm:gap-3">
                 {categoryGroup.skills.map((skill, sIdx) => (
                   <div
                     key={sIdx}
-                    className="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-white/70 dark:bg-[#070c1e]/85 border border-slate-200/80 dark:border-slate-800/80 hover:border-cyan-500/50 hover:bg-cyan-500/5 dark:hover:bg-[#0b132d] transition-all duration-200 cursor-default group shadow-sm hover:shadow-cyan-950/20"
+                    className="flex items-center gap-2.5 sm:gap-3 max-w-full px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-white/70 dark:bg-[#070c1e]/85 border border-slate-200/80 dark:border-slate-800/80 hover:border-cyan-500/50 hover:bg-cyan-500/5 dark:hover:bg-[#0b132d] transition-all duration-200 cursor-default group shadow-sm hover:shadow-cyan-950/20"
                   >
                     {/* Brand Icon */}
                     <div className="w-5 h-5 flex items-center justify-center shrink-0">
@@ -75,7 +75,7 @@ export default function Skills({ onBackToHome }) {
                     </div>
 
                     {/* Skill Name */}
-                    <span className="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200 group-hover:text-cyan-600 dark:group-hover:text-white transition-colors tracking-tight whitespace-nowrap">
+                    <span className="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200 group-hover:text-cyan-600 dark:group-hover:text-white transition-colors tracking-tight sm:whitespace-nowrap break-words min-w-0">
                       {skill.name}
                     </span>
                   </div>

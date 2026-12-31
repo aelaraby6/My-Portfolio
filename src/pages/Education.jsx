@@ -5,7 +5,7 @@ import { GraduationCap, ArrowLeft } from 'lucide-react';
 
 export default function Education({ onBackToHome }) {
   return (
-    <div className="py-12 sm:py-16">
+    <div className="py-6 sm:py-12 lg:py-14">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Navigation Breadcrumb */}

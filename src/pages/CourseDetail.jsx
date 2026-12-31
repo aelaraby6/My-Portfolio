@@ -86,10 +86,10 @@ export default function CourseDetail({ course, onBackToTeaching, onBackToHome })
   const stack = course.stack || [];
 
   return (
-    <div className="py-10 sm:py-16">
+    <div className="py-6 sm:py-12 lg:py-14">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 mb-10">
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400 mb-8 sm:mb-10">
           <button
             type="button"
             onClick={onBackToHome}
@@ -175,7 +175,7 @@ export default function CourseDetail({ course, onBackToTeaching, onBackToHome })
 
         {/* Concise Overview / Outcomes / Setup */}
         {(summaryText || outcomes.length > 0 || stack.length > 0 || prerequisites.length > 0) && (
-          <section className="py-10 border-b border-slate-200 dark:border-slate-800/90 grid grid-cols-1 md:grid-cols-12 gap-10">
+          <section className="py-8 sm:py-10 border-b border-slate-200 dark:border-slate-800/90 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10">
             <div className="md:col-span-7 space-y-6">
               {summaryText && (
                 <div>

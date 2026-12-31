@@ -11,16 +11,16 @@ export default function EducationCard({ item }) {
   const [activeImage, setActiveImage] = useState(null);
 
   return (
-    <div className="glass-card rounded-2xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800/90 hover:border-cyan-500/40 relative overflow-hidden group">
+    <div className="glass-card rounded-2xl p-4 min-[400px]:p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800/90 hover:border-cyan-500/40 relative overflow-hidden group">
       
       {/* Subtle top accent gradient */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-indigo-500 to-purple-500 opacity-80" />
 
       {/* Header section: Logo, Degree & Institution */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
-        <div className="flex items-start gap-4">
+        <div className="flex items-start gap-3 sm:gap-4 min-w-0">
           {/* Institution Logo */}
-          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center shrink-0 shadow-sm overflow-hidden group-hover:scale-105 transition-transform">
+          <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center shrink-0 shadow-sm overflow-hidden group-hover:scale-105 transition-transform">
             {item.icon ? (
               <img 
                 src={assetUrl(item.icon)} 
@@ -34,11 +34,11 @@ export default function EducationCard({ item }) {
                 }}
               />
             ) : (
-              <GraduationCap className="w-8 h-8 text-cyan-500" />
+              <GraduationCap className="w-7 h-7 sm:w-8 sm:h-8 text-cyan-500" />
             )}
           </div>
 
-          <div>
+          <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap mb-1">
               <span className="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400">
                 {item.institution}
@@ -95,16 +95,16 @@ export default function EducationCard({ item }) {
           <div className="text-xs font-mono uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-3">
             Key Academic Coursework &amp; Grades
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-2.5">
             {item.courses.map((c, idx) => (
               <div 
                 key={idx}
-                className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80"
+                className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 min-w-0"
               >
-                <span className="text-xs font-medium text-slate-800 dark:text-slate-200 truncate pr-1">
+                <span className="text-xs font-medium text-slate-800 dark:text-slate-200 truncate min-w-0">
                   {c.name}
                 </span>
-                <span className="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded">
+                <span className="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded shrink-0">
                   {c.grade}
                 </span>
               </div>
@@ -120,11 +120,11 @@ export default function EducationCard({ item }) {
             href={item.project.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs sm:text-sm font-medium transition-all group/btn shadow-sm"
+            className="inline-flex items-center gap-2.5 max-w-full px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs sm:text-sm font-medium leading-snug transition-all group/btn shadow-sm"
           >
-            <GithubIcon className="w-4 h-4" />
-            <span>{item.project.name}</span>
-            <ExternalLink className="w-3.5 h-3.5 opacity-70 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
+            <GithubIcon className="w-4 h-4 shrink-0" />
+            <span className="min-w-0 break-words">{item.project.name}</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-70 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
           </a>
         </div>
       )}
@@ -135,7 +135,7 @@ export default function EducationCard({ item }) {
           <div className="text-xs font-mono uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-3">
             Ceremony &amp; Distinction Gallery
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-2 sm:grid-cols-3 gap-3">
             {item.images.map((img, idx) => (
               <button
                 key={idx}
@@ -167,18 +167,18 @@ export default function EducationCard({ item }) {
           className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 animate-in fade-in duration-200"
           onClick={() => setActiveImage(null)}
         >
-          <div className="relative max-w-4xl max-h-[90vh] flex flex-col items-center">
-            <button
-              onClick={() => setActiveImage(null)}
-              className="absolute -top-10 right-0 p-2 text-white/80 hover:text-white bg-slate-800/80 rounded-full cursor-pointer"
-              aria-label="Close image preview"
-            >
-              <X className="w-5 h-5" />
-            </button>
+          <button
+            onClick={() => setActiveImage(null)}
+            className="fixed top-4 right-4 z-10 p-2.5 text-white/90 hover:text-white bg-slate-800/90 hover:bg-slate-700 rounded-full cursor-pointer transition-colors"
+            aria-label="Close image preview"
+          >
+            <X className="w-5 h-5" />
+          </button>
+          <div className="relative max-w-4xl max-h-[85vh] flex flex-col items-center">
             <img 
               src={activeImage} 
               alt="Enlarged preview" 
-              className="max-w-full max-h-[85vh] rounded-2xl object-contain border border-slate-700 shadow-2xl"
+              className="max-w-full max-h-[82vh] rounded-2xl object-contain border border-slate-700 shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             />
           </div>
