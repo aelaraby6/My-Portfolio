@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Home, GraduationCap, FolderGit2, Briefcase, Cpu, Mail, BookOpen } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
+import MusicToggle from './MusicToggle';
 
 export default function Navbar({ activePage, onNavigate }) {
   const [scrolled, setScrolled] = useState(false);
@@ -76,8 +77,9 @@ export default function Navbar({ activePage, onNavigate }) {
           {/* Vertical Divider */}
           <div className="w-[1px] h-4 sm:h-5 bg-slate-300 dark:bg-slate-700/80 mx-0.5 sm:mx-1 shrink-0" />
 
-          {/* Theme Toggle Button */}
-          <div className="shrink-0">
+          {/* Controls: Ambient Music & Theme Toggle */}
+          <div className="flex items-center gap-0.5 sm:gap-1 shrink-0">
+            <MusicToggle />
             <ThemeToggle />
           </div>
         </div>
