@@ -86,10 +86,10 @@ export default function MusicToggle() {
       aria-pressed={isPlaying}
       aria-label={isPlaying ? 'Mute music' : 'Play music'}
       title={isPlaying ? 'Mute music' : 'Play music'}
-      className={`relative flex items-center justify-center w-7 h-7 min-[360px]:w-8 min-[360px]:h-8 sm:w-9 sm:h-9 rounded-full border transition-all duration-200 focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:outline-none cursor-pointer ${
+      className={`relative flex items-center justify-center w-7 h-7 min-[360px]:w-8 min-[360px]:h-8 sm:w-9 sm:h-9 rounded-full border transition-all duration-200 focus-visible:ring-2 focus-visible:ring-[#5674a8] focus-visible:outline-none cursor-pointer ${
         isPlaying
-          ? 'text-cyan-600 dark:text-cyan-300 bg-cyan-500/15 dark:bg-cyan-950/90 border-cyan-400/50 dark:border-cyan-500/50 shadow-[0_0_12px_rgba(56,189,248,0.28)]'
-          : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-cyan-300 bg-slate-200/60 dark:bg-slate-900/80 hover:bg-slate-300/70 dark:hover:bg-slate-800/90 border-slate-300/50 dark:border-slate-800/80'
+          ? 'text-[#162238] dark:text-[#eaeef3] bg-[#e8eef7] dark:bg-[#203252] border-[#c4d1e5] dark:border-[#3c547d] shadow-sm'
+          : 'text-slate-600 dark:text-[#b2bfd4] hover:text-[#162238] dark:hover:text-[#eaeef3] bg-white/90 dark:bg-[#172035]/90 hover:bg-[#e8eef7] dark:hover:bg-[#203252]/80 border-slate-200/90 dark:border-[#2e3d59]/85 hover:border-[#cfd9e8] dark:hover:border-[#40567d]'
       }`}
     >
       {isPlaying ? (
@@ -102,7 +102,7 @@ export default function MusicToggle() {
           <span className="w-[2px] rounded-full bg-current animate-eq-3" />
         </span>
       ) : (
-        <VolumeX className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-200" />
+        <VolumeX strokeWidth={1.65} className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-200" />
       )}
     </button>
   );
