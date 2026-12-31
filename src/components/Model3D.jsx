@@ -75,7 +75,7 @@ export default function Model3D() {
   }, [loaded]);
 
   return (
-    <div className="relative w-full max-w-[340px] sm:max-w-[420px] lg:max-w-[480px] aspect-square mx-auto flex items-center justify-center select-none">
+    <div className="relative w-full max-w-[min(100%,240px)] sm:max-w-[min(100%,300px)] md:max-w-[min(100%,340px)] lg:max-w-[min(100%,420px,64dvh)] xl:max-w-[min(100%,480px,70dvh)] aspect-square mx-auto flex items-center justify-center select-none">
       {/* Ambient Cosmic Light Glow */}
       <div className="absolute inset-4 rounded-full bg-gradient-to-tr from-cyan-500/20 via-indigo-500/15 to-purple-500/20 blur-3xl pointer-events-none animate-pulse-soft" />
 

@@ -7,11 +7,7 @@ export default function RootLayout({ children, activePage, onNavigate }) {
 
   return (
     <div 
-      className={`relative selection:bg-cyan-500/30 selection:text-cyan-200 ${
-        isHome 
-          ? 'h-screen max-h-screen overflow-hidden flex flex-col' 
-          : 'min-h-screen flex flex-col'
-      }`}
+      className="relative min-h-dvh flex flex-col overflow-x-clip selection:bg-cyan-500/30 selection:text-cyan-200"
     >
       {/* Background Starlight & Ambient Nebula */}
       <SpaceBackground />
@@ -23,7 +19,7 @@ export default function RootLayout({ children, activePage, onNavigate }) {
       <main 
         className={`relative z-10 flex-grow ${
           isHome 
-            ? 'h-full max-h-screen overflow-hidden flex items-center pt-12' 
+            ? 'flex items-center justify-center pt-20 pb-8 sm:pt-24 sm:pb-10 lg:pt-20 lg:pb-8' 
             : 'pt-20 pb-16'
         }`}
       >
