@@ -13,6 +13,16 @@
       { "name": "CSS3", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" }
     ]
   },
+
+   {
+    "category": "ML / RESEARCH",
+    "skills": [
+      { "name": "PyTorch", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" },
+      { "name": "CUDA", "icon": "https://cdn.simpleicons.org/nvidia" },
+      { "name": "TensorFlow", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
+      { "name": "Scikit-learn", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" }
+    ]
+  },
   {
     "category": "WEB & MOBILE",
     "skills": [
@@ -48,15 +58,6 @@
       { "name": "Apache Kafka", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" },
       { "name": "Nginx", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" },
       { "name": "IP Routing (OSPF/BGP)", "icon": "https://cdn.simpleicons.org/cisco" }
-    ]
-  },
-  {
-    "category": "ML / RESEARCH",
-    "skills": [
-      { "name": "PyTorch", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" },
-      { "name": "CUDA", "icon": "https://cdn.simpleicons.org/nvidia" },
-      { "name": "TensorFlow", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
-      { "name": "Scikit-learn", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" }
     ]
   }
 ]
